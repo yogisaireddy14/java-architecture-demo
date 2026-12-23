@@ -1,0 +1,7 @@
+﻿{
+    "dependencies":  [
+                         "customer-service",
+                         "order-service"
+                     ],
+    "service":  "gateway"
+}

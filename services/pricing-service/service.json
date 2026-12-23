@@ -1,0 +1,6 @@
+﻿{
+    "dependencies":  [
+                         "promotion-service"
+                     ],
+    "service":  "pricing-service"
+}

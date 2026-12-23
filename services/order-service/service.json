@@ -1,0 +1,10 @@
+﻿{
+    "dependencies":  [
+                         "catalog-service",
+                         "inventory-service",
+                         "payment-service",
+                         "shipping-service",
+                         "notification-service"
+                     ],
+    "service":  "order-service"
+}

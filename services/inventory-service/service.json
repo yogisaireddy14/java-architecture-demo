@@ -1,0 +1,6 @@
+﻿{
+    "dependencies":  [
+                         "catalog-service"
+                     ],
+    "service":  "inventory-service"
+}

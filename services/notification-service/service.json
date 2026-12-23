@@ -1,0 +1,6 @@
+﻿{
+    "dependencies":  [
+                         "customer-service"
+                     ],
+    "service":  "notification-service"
+}
