@@ -1,4 +1,4 @@
-﻿{
+{
     "dependencies":  [
                          "customer-service",
                          "order-service"

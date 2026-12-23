@@ -1,4 +1,4 @@
-﻿# Java architecture demo
+# Java architecture demo
 
 Ten independent Java HTTP services. Each `/` endpoint calls the health endpoints of its declared dependencies; `/health` returns its own status. No database or OpenTelemetry is included.
 
